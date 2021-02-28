@@ -8,4 +8,10 @@ if not, when you install TensorFlow, it will come to an error, as follows: "Coul
 
 # Datasets
 ### tensorflow_datasets
-`ds, info = tfds.load('mnist', split='train', with_info=True)`
+`ds = tfds.load('mnist')`
+
+# Model
+
+# Training
+
+# Testing 
