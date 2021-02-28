@@ -8,9 +8,31 @@ if not, when you install TensorFlow, it will come to an error, as follows: "Coul
 
 # Datasets
 ### tensorflow_datasets
-when installing tensorflow_datasets occurs unacceptable error: 
-ERROR: After October 2020 you may experience errors when installing or updating packages. This is because pip will change the way that it resolves dependency conflicts.
-
-We recommend you use --use-feature=2020-resolver to test your packages with the new resolver before it becomes the default.
-
-tensorflow-metadata 0.28.0 requires absl-py<0.11,>=0.9, but you'll have absl-py 0.11.0 which is incompatible.
+`ds, info = tfds.load('mnist', split='train', with_info=True)`
+`tfds.core.DatasetInfo(
+    name='mnist',
+    full_name='mnist/3.0.1',
+    description="""
+    The MNIST database of handwritten digits.
+    """,
+    homepage='http://yann.lecun.com/exdb/mnist/',
+    data_path='/Users/lisatang/tensorflow_datasets/mnist/3.0.1',
+    download_size=11.06 MiB,
+    dataset_size=21.00 MiB,
+    features=FeaturesDict({
+        'image': Image(shape=(28, 28, 1), dtype=tf.uint8),
+        'label': ClassLabel(shape=(), dtype=tf.int64, num_classes=10),
+    }),
+    supervised_keys=('image', 'label'),
+    splits={
+        'test': <SplitInfo num_examples=10000, num_shards=1>,
+        'train': <SplitInfo num_examples=60000, num_shards=1>,
+    },
+    citation="""@article{lecun2010mnist,
+      title={MNIST handwritten digit database},
+      author={LeCun, Yann and Cortes, Corinna and Burges, CJ},
+      journal={ATT Labs [Online]. Available: http://yann.lecun.com/exdb/mnist},
+      volume={2},
+      year={2010}
+    }""",
+)`
